@@ -1,0 +1,5 @@
+id,name,email,password_hash,role,status,created_at
+1,hello,hello@example.com,abc123,ADMIN,ACTIVE,2026-04-01 10:00:00
+2,hi,hi@example.com,def456,USER,ACTIVE,2026-04-01 10:05:00
+3,hey,hey@example.com,ghi789,USER,INACTIVE,2026-04-01 10:10:00
+4,what,what@example.com,jkl012,USER,ACTIVE,2026-04-01 10:15:00
